@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mayuri Janjalkar | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+  <h1>Mayuri Janjalkar</h1>
+  <nav id="nav-links">
+    <a href="#about">Profile</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="hamburger" id="hamburger">
+    <span></span><span></span><span></span>
+  </div>
+</header>
+
+<div class="container">
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Hello, I'm Mayuri</h1>
+    <p>Creative Web Designer & Front-End Developer building modern, responsive, and visually appealing websites.</p>
+    <button onclick="window.location='#contact'">Get in Touch</button>
+    <div class="contact-info">
+      <p><i class="fas fa-phone"></i>+91 8262039631 | Nagpur, Maharashtra</p>
+      <p><i class="fas fa-envelope"></i>mayurijanjalkar27@gmail.com</p>
+      <p><i class="fab fa-linkedin"></i><a href="https://linkedin.com/in/mayuri-janjalkar-a56bbb264" target="_blank">LinkedIn</a></p>
+      <p><i class="fas fa-globe"></i><a href="https://mayuri-portfolio-showcase.lovable.app" target="_blank">Portfolio</a></p>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <img src="/images/profile.jpg" alt="Profile Picture">
+    <div class="text">
+      <h3 class="section-title">Profile</h3>
+      <p>Creative and detail-oriented Web Designer & Front-End Developer with hands-on experience in building responsive and visually appealing websites. Skilled in Figma, WordPress, Shopify, and Photoshop, with a strong understanding of UI/UX principles and modern web technologies. Passionate about creating intuitive user experiences and combining aesthetics with functionality.</p>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <h3 class="section-title">Skills</h3>
+    <div class="skills-container">
+      <div class="skill"><div class="skill-name">HTML5</div><div class="skill-bar"><div class="skill-fill" data-width="90%"></div></div></div>
+      <div class="skill"><div class="skill-name">CSS3</div><div class="skill-bar"><div class="skill-fill" data-width="85%"></div></div></div>
+      <div class="skill"><div class="skill-name">JavaScript</div><div class="skill-bar"><div class="skill-fill" data-width="60%"></div></div></div>
+      <div class="skill"><div class="skill-name">Figma</div><div class="skill-bar"><div class="skill-fill" data-width="95%"></div></div></div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience">
+    <h3 class="section-title">Experience</h3>
+    <div class="card">
+      <h4>Full Stack Development Intern | Probuz Technologies | Jan 2025 – Jul 2025</h4>
+      <ul>
+        <li>Designed and developed responsive website layouts using HTML, CSS, and PHP.</li>
+        <li>Collaborated with developers and project leads to implement user-friendly UI components.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>Power BI Intern | TopDataWorks | Aug 2025</h4>
+      <ul>
+        <li>Created data-driven dashboards with clean, modern UI design.</li>
+        <li>Focused on data storytelling and clarity.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <h3 class="section-title">Projects</h3>
+    <div class="projects">
+      <div class="project-card">
+        <img src="/images/project1.jpg" alt="Real Estate">
+        <div class="overlay">
+          <a href="#">View Live</a>
+          <a href="#">GitHub</a>
+        </div>
+      </div>
+      <div class="project-card">
+        <img src="/images/project2.jpg" alt="Portfolio Website">
+        <div class="overlay">
+          <a href="#">View Live</a>
+          <a href="#">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h3 class="section-title">Contact Me</h3>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+</div>
+
+<footer>&copy; 2025 Mayuri Janjalkar</footer>
+
+<script src="/script.js"></script>
+</body>
+</html>

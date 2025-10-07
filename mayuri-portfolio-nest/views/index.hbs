@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>{{name}} | Portfolio (Dynamic)</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/script.js" defer></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <h1>{{name}}</h1>
+    <nav id="nav-links">
+      <a href="/index.html">Profile (Static)</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+  </header>
+
+  <div class="container">
+    <section class="hero">
+      <h1>Hello, I'm {{name}}</h1>
+      <p>{{description}}</p>
+      <button onclick="window.location='#contact'">Get in Touch</button>
+      <div class="contact-info">
+        <p><i class="fas fa-phone"></i>{{phone}} | {{location}}</p>
+        <p><i class="fas fa-envelope"></i>{{email}}</p>
+        <p><i class="fab fa-linkedin"></i><a href="{{linkedin}}" target="_blank">LinkedIn</a></p>
+        <p><i class="fas fa-globe"></i><a href="{{portfolio}}" target="_blank">Portfolio</a></p>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <img src="/images/profile.jpg" alt="Profile Picture" />
+      <div class="text">
+        <h3 class="section-title">Profile</h3>
+        <p>Creative and detail-oriented Web Designer & Front-End Developer with hands-on experience in building responsive and visually appealing websites. Skilled in Figma, WordPress, Shopify, and Photoshop, with a strong understanding of UI/UX principles and modern web technologies.</p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h3 class="section-title">Skills</h3>
+      <div class="skills-container">
+        {{#each skills}}
+          <div class="skill"><div class="skill-name">{{this.name}}</div><div class="skill-bar"><div class="skill-fill" data-width="{{this.pct}}"></div></div></div>
+        {{/each}}
+      </div>
+    </section>
+
+    <section id="experience">
+      <h3 class="section-title">Experience</h3>
+      {{#each experience}}
+        <div class="card">
+          <h4>{{this.role}} | {{this.org}} | {{this.period}}</h4>
+        </div>
+      {{/each}}
+    </section>
+
+    <section id="projects">
+      <h3 class="section-title">Projects</h3>
+      <div class="projects">
+        <div class="project-card">
+          <img src="/images/project1.jpg" alt="Real Estate">
+          <div class="overlay">
+            <a href="#">View Live</a><a href="#">GitHub</a>
+          </div>
+        </div>
+        <div class="project-card">
+          <img src="/images/project2.jpg" alt="Portfolio Website">
+          <div class="overlay">
+            <a href="#">View Live</a><a href="#">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h3 class="section-title">Contact Me</h3>
+      <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </div>
+
+  <footer>&copy; 2025 {{name}}</footer>
+</body>
+</html>
